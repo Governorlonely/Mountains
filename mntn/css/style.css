@@ -1,0 +1,537 @@
+@import url('https://fonts.googleapis.com/css2?family=Bentham&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+html {
+  box-sizing: inherit;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: white;
+  background-color: #0b1d26;
+
+}
+
+a,
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  user-select: none;
+  background: none;
+  box-shadow: none;
+  text-decoration: none;
+}
+
+h1, h2 , h3, h4, h5, h6 {
+  font-family: "Bentham", sans-serif;
+}
+
+.container {
+  max-width: 1400px;
+  height: auto;
+  margin: 0 auto; /* вн - 0; лп - = */
+  padding: 0 80px;
+}
+
+.header, .main {
+  position: relative;
+  z-index: 10;
+}
+
+
+/*Background*/
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 1200px;
+  overflow: hidden;
+  z-index: -1;
+}
+
+
+.bg-layer {
+  position: absolute;
+  width: 100%;
+  object-fit: cover;
+  z-index: -10;
+}
+
+.sky {
+  top: 0;
+  filter: brightness(0.6);
+}
+
+.mountains {
+  top: 25%;
+}
+
+.man {
+  top: 45%;
+  z-index: -5;
+}
+
+
+.bg-gradient-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 800px;
+
+
+  background: linear-gradient(
+    to bottom,
+    rgba(11, 29, 38, 0) 0%,
+    rgba(11, 29, 38, 0.7) 40%,
+    #0b1d26 90%,
+    #0b1d26 100%
+  );
+  z-index: -2;
+  pointer-events: none;
+}
+
+
+/* Header */
+.header__inner {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 64px 0;
+}
+
+.logo__nav {
+  font-size: 32px;
+  font-family: Bentham,sans-serif;
+  letter-spacing: 3px;
+}
+
+
+.header__nav {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+
+  gap: 50px;
+
+  font-family: Roboto,sans-serif;
+  font-size: 18px;
+}
+
+.header__account {
+  display: flex;
+  gap: 7px;
+  font-family: Roboto,sans-serif;
+  font-size: 17px;
+  color: white;
+}
+
+.header__account--img {
+
+  height: 20px;
+  width: 20px;
+
+}
+/*main*/
+/*Hiking guide*/
+
+
+.hiking--inner {
+  display: flex;
+  flex-direction: row;
+  margin: 0 0 60px;
+
+  height: 800px;
+
+  padding:80px 0;
+}
+
+.follow__us {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  left: 0;
+  top: 33%;
+}
+
+.follow__us--text {
+  transform: rotate(90deg);
+  margin-bottom: 40px;
+}
+
+.follow__us--logo {
+  height: 25px;
+  width: 25px;
+  margin-bottom: 25px;
+}
+
+.hiking--mid {
+  display: flex;
+  margin: 0 auto;
+  flex-direction: column;
+}
+
+.hiking__scroll {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 7px;
+}
+
+.hiking__scroll--arrow {
+  height: 24px;
+  font-weight: 700;
+}
+
+.hiking__line {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 32px;
+
+  font-family: Roboto, sans-serif;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  color: #FBD784;
+}
+
+.hiking__line::before {
+  content: "";
+  display: block;
+  background-color: #FBD784;
+  height: 2px;
+  width: 72px;
+
+}
+
+.hiking__header {
+  font-family: Bentham,sans-serif;
+  font-size: 88px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+
+  max-width: 1030px;
+  width: 100%;
+
+}
+
+
+
+/*Content*/
+.content {
+  padding-bottom: 200px;
+}
+
+.content-section {
+
+}
+
+.content-block {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 200px;
+  gap: 85px;
+}
+
+.content-block-reverse {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 200px;
+  gap: 100px;
+}
+
+.content-copy-rev {
+  font-size: 18px;
+  max-width: 472px;
+  max-height: 100%;;
+
+  margin-bottom: 27px;
+  font-family: Gilroy, sans-serif;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+
+.content__text--header {
+  position: relative;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+
+}
+
+.counter {
+  position: absolute;
+  left: -80px;
+  top: -120px;
+  font-size: 240px;
+  font-weight: 700;
+  z-index: -1;
+  color: rgba(255, 255, 255, 0.1);
+}
+
+.text--header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+
+
+  text-transform: uppercase;
+  color: #FBD784;
+
+  font-family: Gilroy,sans-serif;
+  font-weight: 800;
+  letter-spacing: 6px;
+}
+
+.text--header::before {
+  content: "";
+  height: 2px;
+  width: 72px;
+  background-color: #FBD784;
+}
+
+
+.content__description {
+  max-height: 100%;
+  max-width: 630px;
+}
+
+.content__description--header {
+  font-size: 64px;
+  font-family: Bentham,sans-serif;
+  margin-bottom: 27px;
+}
+
+.content-copy {
+  font-size: 18px;
+  max-width: 472px;
+  max-height: 100%;;
+
+  margin-bottom: 27px;
+  font-family: Gilroy, sans-serif;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.content-action {
+  position: relative;
+  font-size: 18px;
+  color: #FBD784;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.content-action-text {
+  color: #FBD784;
+  font-family: Roboto,sans-serif;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.content-action-arrow {
+  display: flex;
+
+  width: 24px;
+  height: 16px;
+  right: 0;
+  top: 4px;
+}
+
+.content__image {
+  width: 566px;
+  height: 720px;
+}
+
+
+/*Footer*/
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 150px 120px;
+  gap: 30px;
+}
+
+
+.footer__links {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+
+}
+
+.more-on-the-blog {
+  display: flex;
+  flex-direction: column;
+}
+
+.more-on-the-blog__list {
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+.copyright {
+
+}
+
+.copyright__header {
+  font-size: 32px;
+  font-family: Bentham sans-serif;
+  letter-spacing: 3px;
+
+  margin-bottom: 24px;
+}
+
+.copyright__text {
+  font-family: Roboto, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 32px;
+
+  margin-bottom: 122px;
+  max-width: 305px;
+}
+
+.copyright__copyright {
+  margin: 0;
+  opacity: 0.5;
+  font-size: 18px;
+  font-family: Roboto, sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 32px;
+  color: gray;
+}
+
+.footer__links {
+  display: flex;
+  min-width: 553px;
+
+}
+
+.more-on-the-blog__header {
+  margin-bottom: 24px;
+  font-family: Roboto, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  color: #FBD784;
+}
+
+.blog__link {
+  font-family: "Gilroy", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 32px;
+  margin-bottom: 16px;
+}
+
+/*slider__list*/
+.slider__list {
+  position: fixed;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  z-index: 100;
+}
+
+.slider__links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 25px;
+}
+
+.slider__link {
+  color: white;
+  opacity: 0.4;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.slider__link.active {
+  opacity: 1;
+}
+
+.slider-progress-bar {
+  content: "";
+  display: block;
+  position: relative;
+  width: 3px;
+  height: 240px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.progress-indicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background: white;
+
+}
+
+
+/*media*/
+@media (max-width: 1080px) {
+ /*slider__list*/
+  .slider__list, .follow__us {
+    display: none;
+  }
+
+  /*Hiking guide*/
+  .hiking__header {
+    font-size: 66px;
+  }
+
+  /*Footer*/
+  footer {
+    flex-direction: column;
+  }
+
+  .footer__links {
+    flex-direction: column;
+  }
+
+  .copyright {
+
+  }
+
+  .content__image {
+    height: auto;
+    width: 566px;
+  }
+}
+
